@@ -1,5 +1,4 @@
 # programme-management-toolkit
-# Programme Management Toolkit
 
 A practical resource hub for planning, coordinating, implementing and evaluating programmes.
 
